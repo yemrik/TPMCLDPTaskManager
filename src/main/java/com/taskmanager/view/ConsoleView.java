@@ -38,6 +38,7 @@ public class ConsoleView {
         out.println("5. Complete a task");
         out.println("6. Delete a task");
         out.println("7. Statistics");
+        out.println("8. Export tasks to CSV");
         out.println("0. Exit");
     }
 
